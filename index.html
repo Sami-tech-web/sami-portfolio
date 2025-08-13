@@ -1,0 +1,92 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sami Portfolio — Muhammad Sami</title>
+  <meta name="description" content="One-page professional portfolio of Muhammad Sami with projects, about, and contact sections." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    body,html { margin:0; padding:0; height:100%; background:#0a0a0a; color:#fff; scroll-behavior: smooth; }
+    #particles-js { position: fixed; top:0; left:0; width:100%; height:100%; z-index:-1; }
+  </style>
+</head>
+<body class="font-sans">
+<div id="particles-js"></div>
+<header class="flex justify-between items-center p-6 border-b border-gray-800 bg-black bg-opacity-70 fixed w-full top-0 z-50">
+  <div class="text-xl font-bold">Muhammad <span class="text-teal-400">Sami</span></div>
+  <nav class="hidden md:flex space-x-6">
+    <a href="#home" class="hover:text-teal-400">Home</a>
+    <a href="#projects" class="hover:text-teal-400">Projects</a>
+    <a href="#about" class="hover:text-teal-400">About</a>
+    <a href="#contact" class="hover:text-teal-400">Contact</a>
+  </nav>
+</header>
+<main class="pt-24 px-6 max-w-6xl mx-auto space-y-24">
+
+<section id="home" data-aos="fade-up">
+  <h1 class="text-5xl font-extrabold mb-4">Welcome to My <span class="text-teal-400">Portfolio</span></h1>
+  <p class="text-lg text-gray-300 mb-6">I create fast, SEO-optimized, and visually stunning websites for brands that want to stand out.</p>
+  <a href="#projects" class="px-6 py-3 bg-teal-500 text-black font-semibold rounded shadow hover:bg-teal-400">View My Work</a>
+</section>
+
+<section id="projects" data-aos="fade-right">
+  <h2 class="text-4xl font-bold mb-6">Projects</h2>
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="bg-gray-800 p-4 rounded shadow hover:scale-105 transition-transform">
+      <h3 class="font-semibold">FrontBenchers</h3>
+      <p class="text-gray-400 text-sm mt-2">SEO, responsive design, optimization.</p>
+    </div>
+    <div class="bg-gray-800 p-4 rounded shadow hover:scale-105 transition-transform">
+      <h3 class="font-semibold">SBS RCM</h3>
+      <p class="text-gray-400 text-sm mt-2">WordPress build, SEO basics.</p>
+    </div>
+    <div class="bg-gray-800 p-4 rounded shadow hover:scale-105 transition-transform">
+      <h3 class="font-semibold">TeakZyne</h3>
+      <p class="text-gray-400 text-sm mt-2">E-commerce speed optimization.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" data-aos="fade-left">
+  <h2 class="text-4xl font-bold mb-4">About Me</h2>
+  <p class="text-gray-300 mb-4">I am Muhammad Sami, a professional WordPress developer and SEO specialist from Rawalpindi, Pakistan. I deliver websites that rank and perform at top levels, combining design, speed, and search engine optimization.</p>
+  <ul class="list-disc ml-6 text-gray-400">
+    <li>WordPress Development</li>
+    <li>SEO Optimization</li>
+    <li>Speed Optimization</li>
+    <li>Graphic Design</li>
+  </ul>
+</section>
+
+<section id="contact" data-aos="fade-up">
+  <h2 class="text-4xl font-bold mb-4">Contact Me</h2>
+  <p class="mb-6">Let's discuss your project and make something amazing.</p>
+  <form action="mailto:webtrick.sami@gmail.com" method="post" enctype="text/plain" class="space-y-4 max-w-lg">
+    <input type="text" name="name" placeholder="Your Name" class="w-full p-3 bg-gray-900 border border-gray-700 rounded">
+    <input type="email" name="email" placeholder="Your Email" class="w-full p-3 bg-gray-900 border border-gray-700 rounded">
+    <textarea name="message" rows="4" placeholder="Your Message" class="w-full p-3 bg-gray-900 border border-gray-700 rounded"></textarea>
+    <button type="submit" class="px-6 py-3 bg-teal-500 text-black font-semibold rounded hover:bg-teal-400">Send</button>
+  </form>
+</section>
+
+</main>
+<footer class="text-center p-6 text-sm text-gray-500 border-t border-gray-800 mt-12 bg-black bg-opacity-70">
+  © 2025 Muhammad Sami. All rights reserved.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script>
+particlesJS('particles-js', {
+  particles: { number: { value: 80 }, size: { value: 3 }, color: { value: '#00f0ff' },
+    line_linked: { enable: true, color:'#00f0ff' },
+    move: { enable: true, speed: 2 }
+  }
+});
+</script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init();</script>
+</body>
+</html>
